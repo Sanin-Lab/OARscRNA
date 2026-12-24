@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article below."
+title: "Co-expression patterns in single-cell transcriptomes reveal transcriptional shifts"
+authors:
+  - family-names: Chen
+    given-names: Ruizhe
+  - family-names: Chung
+    given-names: Yu-Che
+  - family-names: Kelly
+    given-names: Beth
+  - family-names: Moore
+    given-names: Hannah
+  - family-names: Basu
+    given-names: Sanjib
+  - family-names: Lvovs
+    given-names: Dmitrijs
+  - family-names: Gueguen
+    given-names: Paul
+  - family-names: Sanin
+    given-names: David E
+    orcid: "https://orcid.org/0000-0003-0188-7267"
+year: 2027
+month: 1
+journal: iScience
+volume: 30
+issue: 1
+start: 118538
+doi: "10.1016/j.isci.2026.118538"
+url: "https://github.com/Sanin-Lab/OARscRNA"
+language: en
