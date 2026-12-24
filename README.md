@@ -85,6 +85,6 @@ OAR scores are typically more informative when distinguishing among cells of the
 Identify genes responsible for high OAR scoring cells at a single cell resolution: `vignette("Gene_expression")`
 
 ## References
-*scRNAseq implementation:* Chen, R., Moore, H., Gueguen, PM., Kelly, B., Sanin, DE., (2025). Co-expression patterns in single-cell transcriptomes reveal transcriptional shifts. *In press*
+*Chen R, Chung Y-C, Kelly B, Moore H, Basu S, Lvovs D, Gueguen P, Sanin DE. Co-expression patterns in single-cell transcriptomes reveal transcriptional shifts. iScience 2027;30:118538.*
 
 *Copyright 2025 - The Johns Hopkins University*
